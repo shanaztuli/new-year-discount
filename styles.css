@@ -34,7 +34,7 @@
   background: linear-gradient(180deg, rgb(18, 8, 36), rgba(7, 2, 17, 0) 100%),
     url(images/Banner\ Image.png) 100% center / cover no-repeat;
 
-  width: 100%;
+  /* width: 100%; */
 }
 .banner-sub-title {
   text-align: center;
@@ -43,6 +43,37 @@
   font-size: 2.4em;
 }
 .banner-title {
+}
+.mid-section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  font-family: Inter;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.mid-title {
+  color: rgba(255, 0, 0, 1);
+  font-size: 5.5rem;
+  font-weight: 600;
+}
+.mid-title2 {
+  margin-bottom: 0px;
+  color: rgba(255, 0, 0, 1);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.mid-title3 {
+  color: rgba(7, 2, 17, 1);
+  font-size: 3rem;
+  font-weight: 600;
+}
+.mid-image img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Ensures it behaves as a block element */
+  margin: 0 auto;
 }
 
 @media (max-width: 576px) {
@@ -57,6 +88,12 @@
   }
   .banner-sub-title {
     font-size: 1.5rem;
+  }
+  .mid-title {
+    font-size: 50px;
+  }
+  .mid-title3 {
+    font-size: 30px;
   }
 }
 
